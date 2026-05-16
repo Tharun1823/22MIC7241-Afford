@@ -1,0 +1,7 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "description": "Reusable backend logging package with remote API integration.",
+  "main": "index.js",
+  "type": "commonjs"
+}

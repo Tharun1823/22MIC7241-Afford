@@ -1,0 +1,10 @@
+{
+  "name": "vehicle_scheduling",
+  "version": "1.0.0",
+  "description": "Vehicle maintenance task selector and priority inbox sample code.",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "priority": "node priority_inbox.js"
+  }
+}

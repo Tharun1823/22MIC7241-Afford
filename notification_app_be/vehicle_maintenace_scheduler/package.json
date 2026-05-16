@@ -1,0 +1,9 @@
+{
+  "name": "vehicle_maintenace_scheduler",
+  "version": "1.0.0",
+  "description": "Scheduler package for vehicle maintenance reminders.",
+  "main": "scheduler.js",
+  "dependencies": {
+    "node-schedule": "^2.1.1"
+  }
+}
